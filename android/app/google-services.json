@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "810236320615",
+    "project_id": "planning-on-hai",
+    "storage_bucket": "planning-on-hai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810236320615:android:18e3256d7d58c927ed6dc2",
+        "android_client_info": {
+          "package_name": "com.example.planning_on_hai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "810236320615-phnsveg07m8vlv7ne2e8bb9jhdlis4rp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy1xQRQQxsbDJ69QNSABN13ukZkwAh2Uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "810236320615-phnsveg07m8vlv7ne2e8bb9jhdlis4rp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "810236320615-a0chvlt642h9i8inoum5jhe0njjpt90p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.planningOnHai"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
